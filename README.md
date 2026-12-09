@@ -40,18 +40,21 @@ Add only problems that are actually present in the repository. Keep one clearly 
 ## Cadence Maintenance Notes
 #include<bits/stdc++.h>
 using namespace std;
-
-void print(int n){
-    int i,j;
-    for (i=1;i<=n;i++)
+void print(int n){int start;
+        start=1;           
+    for (int i=0;i<n;i++)
     {
-        for (j=1;j<=i;j++)
-        {
-            cout<<i;
+        if(i%2===0)
+        start=1;
+    else start=0;
+       
+        for(int j=0;j<=i;j++)
+        { 
+            cout<<start;
+           start=1-start;
         }
-        cout<<"\n";
+     cout<<endl;
     }
-    
 }
 int main(){
     int n;
@@ -59,7 +62,6 @@ int main(){
     cin>>n;
     print(n);
     return 0;
-
 }
 
 <!-- cadence-audit:end -->
