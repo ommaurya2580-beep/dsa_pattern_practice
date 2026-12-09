@@ -35,3 +35,31 @@ Add only problems that are actually present in the repository. Keep one clearly 
 ## Author
 
 **Om Maurya** — [GitHub](https://github.com/ommaurya2580-beep)
+
+<!-- cadence-audit:start -->
+## Cadence Maintenance Notes
+#include<bits/stdc++.h>
+using namespace std;
+
+void print(int n){
+    int i,j;
+    for (i=1;i<=n;i++)
+    {
+        for (j=1;j<=i;j++)
+        {
+            cout<<i;
+        }
+        cout<<"\n";
+    }
+    
+}
+int main(){
+    int n;
+    cout<<"enter number";
+    cin>>n;
+    print(n);
+    return 0;
+
+}
+
+<!-- cadence-audit:end -->
